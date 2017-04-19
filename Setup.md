@@ -9,3 +9,5 @@ does not contain any errors. Remove the offending ppa's from /etc/apt/sources.li
 >> sudo apt-get install rvm
 >> source /etc/profile.d/rvm.sh 
 >> rvm install ruby
+>> rvm ruby-2.4.0
+>> bundle exec middleman server
